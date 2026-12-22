@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 400" width="860" height="400" role="img" aria-label="How the STM32F411 starts: Reset_Handler copies .data to SRAM, clears .bss and calls main" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif"><title>How the STM32F411 starts: Reset_Handler copies .data to SRAM, clears .bss and calls main</title><rect x=".5" y=".5" width="859" height="399" rx="10" fill="#fff" stroke="#d1d9e0"/>
+<text x="150" y="38" font-size="16" fill="#1f2328" text-anchor="middle" font-weight="600">Flash</text>
+<text x="150" y="58" font-size="13" fill="#59636e" text-anchor="middle" font-weight="400" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace">0x08000000, 512 KB</text>
+<text x="710" y="38" font-size="16" fill="#1f2328" text-anchor="middle" font-weight="600">SRAM</text>
+<text x="710" y="58" font-size="13" fill="#59636e" text-anchor="middle" font-weight="400" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace">0x20000000, 128 KB</text>
+<rect x="40" y="74" width="220" height="56" rx="4" fill="#fbefff" stroke="#8250df" stroke-width="1.5"/>
+<text x="150.0" y="97.0" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">Vector table</text>
+<text x="150.0" y="117.0" font-size="13" fill="#59636e" text-anchor="middle" font-weight="400">stack pointer, Reset_Handler</text>
+<rect x="40" y="130" width="220" height="150" rx="4" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+<text x="150.0" y="200.0" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">.text</text>
+<text x="150.0" y="220.0" font-size="13" fill="#59636e" text-anchor="middle" font-weight="400">code and constants</text>
+<rect x="40" y="280" width="220" height="60" rx="4" fill="#fff1e5" stroke="#bc4c00" stroke-width="1.5"/>
+<text x="150.0" y="305.0" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">.data</text>
+<text x="150.0" y="325.0" font-size="13" fill="#59636e" text-anchor="middle" font-weight="400">initial values</text>
+<rect x="600" y="74" width="220" height="60" rx="4" fill="#fff1e5" stroke="#bc4c00" stroke-width="1.5"/>
+<text x="710.0" y="99.0" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">.data</text>
+<text x="710.0" y="119.0" font-size="13" fill="#59636e" text-anchor="middle" font-weight="400">initialized variables</text>
+<rect x="600" y="134" width="220" height="60" rx="4" fill="#f6f8fa" stroke="#6e7781" stroke-width="1.5"/>
+<text x="710.0" y="159.0" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">.bss</text>
+<text x="710.0" y="179.0" font-size="13" fill="#59636e" text-anchor="middle" font-weight="400">zeroed variables</text>
+<rect x="600" y="194" width="220" height="90" fill="#fff" stroke="#8c959f" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="710" y="243" font-size="13" fill="#59636e" text-anchor="middle" font-weight="400">free</text>
+<rect x="600" y="284" width="220" height="56" rx="4" fill="#dafbe1" stroke="#1a7f37" stroke-width="1.5"/>
+<text x="710.0" y="307.0" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600">Stack</text>
+<text x="710.0" y="327.0" font-size="13" fill="#59636e" text-anchor="middle" font-weight="400">grows down from 0x20020000</text>
+<rect x="330" y="84" width="205" height="240" rx="8" fill="#f6f8fa" stroke="#6e7781" stroke-width="1.5"/>
+<text x="432.5" y="209.0" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600"></text>
+<text x="432" y="112" font-size="15" fill="#1f2328" text-anchor="middle" font-weight="600" font-family="ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',monospace">Reset_Handler</text>
+<circle cx="355" cy="145" r="11" fill="#1f2328"/>
+<text x="355" y="150" font-size="13" fill="#fff" text-anchor="middle" font-weight="600">1</text>
+<text x="374" y="150" font-size="14" fill="#1f2328" text-anchor="start" font-weight="400">CPU loads SP and PC</text>
+<circle cx="355" cy="189" r="11" fill="#1f2328"/>
+<text x="355" y="194" font-size="13" fill="#fff" text-anchor="middle" font-weight="600">2</text>
+<text x="374" y="194" font-size="14" fill="#1f2328" text-anchor="start" font-weight="400">Copy .data</text>
+<circle cx="355" cy="233" r="11" fill="#1f2328"/>
+<text x="355" y="238" font-size="13" fill="#fff" text-anchor="middle" font-weight="600">3</text>
+<text x="374" y="238" font-size="14" fill="#1f2328" text-anchor="start" font-weight="400">Clear .bss</text>
+<circle cx="355" cy="277" r="11" fill="#1f2328"/>
+<text x="355" y="282" font-size="13" fill="#fff" text-anchor="middle" font-weight="600">4</text>
+<text x="374" y="282" font-size="14" fill="#1f2328" text-anchor="start" font-weight="400">Call main()</text>
+<polyline points="260.0,102.0 295.0,102.0 295.0,145.0 323.0,145.0" fill="none" stroke="#8250df" stroke-width="2"/><polygon points="330.0,145.0 321.8,148.7 321.8,141.3" fill="#8250df"/>
+<polyline points="260.0,310.0 295.0,310.0 295.0,189.0 323.0,189.0" fill="none" stroke="#bc4c00" stroke-width="2"/><polygon points="330.0,189.0 321.8,192.7 321.8,185.3" fill="#bc4c00"/>
+<polyline points="535.0,189.0 557.0,189.0 557.0,104.0 593.0,104.0" fill="none" stroke="#bc4c00" stroke-width="2"/><polygon points="600.0,104.0 591.8,107.7 591.8,100.3" fill="#bc4c00"/>
+<polyline points="535.0,233.0 577.0,233.0 577.0,164.0 593.0,164.0" fill="none" stroke="#6e7781" stroke-width="2"/><polygon points="600.0,164.0 591.8,167.7 591.8,160.3" fill="#6e7781"/>
+<text x="430" y="375" font-size="13" fill="#59636e" text-anchor="middle" font-weight="400">The section boundaries come from the linker script; the copy and clear loops are in the startup file.</text>
+</svg>
